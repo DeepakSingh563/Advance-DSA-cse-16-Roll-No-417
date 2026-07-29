@@ -5,7 +5,7 @@ inline int square(int n){
     return n*n;
 }
 int add(int a,int b=6){
-    return a=b;
+    return a+b;
 }
 int calculate(int a,int b){
     return a+b;
